@@ -18,5 +18,5 @@ Identidade tirada do logo (preto e branco, serifa gravada): hero claro em que a 
 
 ## Pendências
 1. Número da OAB do Ricardo Luis Aroni (rodapé mostra nome da sociedade e CNPJ).
-2. Fotos de banco nos cards de situação (hoje só ícones).
+2. Fotos de banco: Freepik (licença gratuita); conferir atribuição no rodapé se o cliente quiser manter a licença free.
 3. Domínio do cliente: apontar para a Vercel.
